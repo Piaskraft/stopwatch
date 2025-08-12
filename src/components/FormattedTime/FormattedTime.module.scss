@@ -1,0 +1,14 @@
+/* FormattedTime.module.scss */
+.display {
+  font-size: clamp(2.6rem, 7vw, 3.8rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  margin: .4rem 0 .2rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+  color: #eef2f8;
+  text-shadow:
+    0 1px 0 rgba(0,0,0,0.4),
+    0 8px 22px rgba(0,0,0,0.35);
+  user-select: none;
+}
