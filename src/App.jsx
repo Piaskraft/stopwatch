@@ -31,6 +31,15 @@ function App() {
     return () => { if (timerId) clearInterval(timerId); };
   }, [timerId]);
 
+  useEffect(() => {
+  console.log('[App] MOUNT');
+  return () => {
+    console.log('[App] UNMOUNT (cleanup)');
+  };
+}, []);
+
+
+
   return (
     <div className={styles.container}>
       <main className={styles.card}>
